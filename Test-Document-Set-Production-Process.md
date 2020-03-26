@@ -16,10 +16,10 @@ The Corpus will then allow us track the success of the tool in identifying the d
 As discussed, initially we will be using completed legal agreements. We have a bank of these available for use. They contain variety of data that should be removed/replaced (displaced!), so we believe they will be very useful for the initial stages of development. The logical structure of these documents may make it easier for the tool to identify the sensitive data. We do not believe this is necessarily an issue, but we will need to test and continue development with other document types.
         Subject to licensing restrictions we will gather other source material for the Tool to work on. Sources we are considering are Wikipedia, blogs, news sites, corporate sites. Realistically we can use any source material, as long as it has data that we want to remove.
 ### The Process
-        The process is as follows:
+The process is as follows:
             * Source material will be identified
             * Source material will be converted to our Raw Document format (exact format to be decided, will likely be a mark down format)
             * Sensitive Data will be manually identified and replaced with the Tags
             * Raw Documents and Sanitised Documents made available to the developers as a Corpus.
 ### Conclusion
-        There will be three initial strands of work to develop the Corpus: (i) develop the tagging schema to use on the sanitised documents; (ii) sanitise the initial pool of legal documents; and (iii) identify additional source material to use in testing and development.
+There will be three initial strands of work to develop the Corpus: (i) develop the tagging schema to use on the sanitised documents; (ii) sanitise the initial pool of legal documents; and (iii) identify additional source material to use in testing and development.
