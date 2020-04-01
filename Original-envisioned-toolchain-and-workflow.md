@@ -27,3 +27,7 @@ Processed documents will have multiple output options, including an option to ou
 It is intended that any output other than marked up text will be processed back into ODT in way that best sustains the styling and layout of the original document, including where possible scanned originals. This means PDF output would be an invisible secondary output stage, which opens up the option of also converting back to the original file format in future iterations. The style information and what sections of text have the style applied we would hope to extract from the first copy or, as mentioned above, from the OCR process.
 
 For both the scanned documents and digital originals it would be useful to have a "best fit" font recognition to use in the output and potentially within the review UI. This would likely need some development work but would be in collaboration with an existing effort (see TypeFont). We would want to limit matching fonts to those available i.e. fonts that are under an open licence, although it might be of interest to note in the document description the "best best" match and the one used as an alternative.
+
+---
+
+A workflow was modelled as part of the original conception and can be found here![Original workflow](https://github.com/searchanddisplace/documentation/blob/master/original%20workflow.svg)
