@@ -30,5 +30,4 @@ For both the scanned documents and digital originals it would be useful to have 
 
 ---
 
-A workflow was modelled as part of the original conception and has been uploaded to the documentation sub-project repo, inlined here for ease of reference|
-[Original workflow](https://github.com/searchanddisplace/documentation/blob/master/original%20workflow.svg)
+A workflow was modelled as part of the original conception and has been uploaded to the documentation sub-project repo, inlined here for ease of reference![Original workflow](https://github.com/searchanddisplace/documentation/blob/master/original%20workflow.svg)
